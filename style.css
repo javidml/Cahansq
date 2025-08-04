@@ -1,0 +1,23 @@
+.nav{
+    background: #EAEAEA;
+    height: 105px;
+}
+.logoMain {
+    position: relative;
+}
+
+.clipped-box {
+    background-color: #E42526;
+    width: 300px;
+    height: 130px;
+    clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%);
+    /* bu polygon hissələri kəsir */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logoImg {
+    width: 90%;
+    height: auto;
+}
